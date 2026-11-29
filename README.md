@@ -1,4 +1,4 @@
-**[Download Antler 1.3.0](https://github.com/sanders60r/Antler/releases/download/v1.3.0/Antler-1.3.0.exe)**
+**[Download Antler 1.3.1](https://github.com/sanders60r/Antler/releases/download/v1.3.1/Antler-1.3.1.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,31 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with everything filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.2.0
+## What's new in 1.3
+
+- **Recover an ECU that won't start** (ME7): on the Flash card, for a car left
+  unable to start by an interrupted write. No Detect car needed.
+- Tuning tabs: Save bin now saves into the bin you loaded and keeps one
+  untouched copy beside it. The tabs share the same bin and logs as you switch.
+- More cars: the 2007 ME9 program P010D600 in the tuning tabs, and Speed
+  density logging on every 50WRHJ file.
+- **VW / Audi ME7 (1.8T and 2.7T)** over the K-line, in the same screens: Detect
+  car, logging, flash read and fault codes. Flashing a VW / Audi is switched
+  off as a safeguard. Talking to a VW / Audi needs Python 3 installed
+  (32-bit Python for a J2534 cable).
+
+1.3.1 changes the VW / Audi side only:
+
+- Antler carries no helper program any more. 1.3.0 unpacked one
+  (`ME7Info.exe`) into a `VAG` folder next to itself; if your antivirus
+  objected to 1.3.0, that is the likely reason. Run from the same folder,
+  1.3.1 deletes that copy.
+- For an ECU it does not know, Antler makes the logging list from your flash
+  read by itself.
+- Logging: a **5120 file** box, for cars running a 5120 file, so boost and the
+  other pressures read true instead of half.
+
+## From 1.2.0
 
 - The 1999 S80 2.0T automatic (20S1 software) is now recognised, with its own
   logging file. The Ignition tab recognises it too.
