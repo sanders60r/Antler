@@ -1,4 +1,4 @@
-**[Download Antler 1.2.1](https://github.com/sanders60r/Antler/releases/download/v1.2.1/Antler-1.2.1.exe)**
+**[Download Antler 1.3.0](https://github.com/sanders60r/Antler/releases/download/v1.3.0/Antler-1.3.0.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
