@@ -20,3 +20,19 @@ rkam, jazdw, maZer.GTi and others).
 
 The VolvoTools code remains the copyright of its author. Contact him before
 reusing it.
+
+VW / Audi (K-line) support
+--------------------------
+Antler talks to a VW / Audi ME7 engine computer with its own K-line / KWP2000
+and checksum code, a port of me7suite from the Flash Suite project. The
+logging lists it makes are in the ME7Logger file format, with variable names,
+units and scalings from ME7Logger's definitions and ME7Info's output. No
+ME7Logger program is bundled. The methods are those of free community tools
+from the nefariousmotorsports.com (NefMoto) world:
+
+  - ME7Logger / ME7Info (file format, variable definitions)   (c) mki
+  - NefMoto flashing and seed/key methods   Tony, nefariousmotorsports.com
+  - ME7Sum checksum method                  and others
+
+Antler is, and always will be, a free tool. Contact the respective authors
+before reusing their work.
