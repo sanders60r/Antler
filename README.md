@@ -1,4 +1,4 @@
-**[Download Antler 1.3.1](https://github.com/sanders60r/Antler/releases/download/v1.3.1/Antler-1.3.1.exe)**
+**[Download Antler 1.4.0](https://github.com/sanders60r/Antler/releases/download/v1.4.0/Antler-1.4.0.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,18 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with everything filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.3
+## What's new in 1.4
+
+- **VW / Audi needs no Python any more.** Detect car, logging, fault codes,
+  flash and EEPROM read and the checksum buttons all run inside Antler, with a
+  KKL cable or a J2534 cable. There is nothing to install. Antler no longer
+  puts Python files next to itself, and removes the ones 1.3 left there.
+- VW / Audi logging: when Antler made the logging list itself, a channel whose
+  address it could not confirm a second way is marked **unconfirmed** in the
+  channel list.
+- **Recover ECU** only takes the engine computer's own answer as caught.
+
+## From 1.3
 
 - **Recover an ECU that won't start** (ME7): on the Flash card, for a car left
   unable to start by an interrupted write. No Detect car needed.
@@ -45,8 +56,7 @@ upcoming update.
   density logging on every 50WRHJ file.
 - **VW / Audi ME7 (1.8T and 2.7T)** over the K-line, in the same screens: Detect
   car, logging, flash read and fault codes. Flashing a VW / Audi is switched
-  off as a safeguard. Talking to a VW / Audi needs Python 3 installed
-  (32-bit Python for a J2534 cable).
+  off as a safeguard. (1.3 needed Python 3 installed for this; 1.4 does not.)
 
 1.3.1 changes the VW / Audi side only:
 
@@ -358,6 +368,8 @@ version fixes things and supports more cars.
 | Log profiles and MPH / km/h | Not yet confirmed on a car |
 | Mongoose driver-fix pointer on Windows 11 (new in 1.1.0) | Not yet confirmed on a PC with the problem |
 | Recovery after an interrupted write, "Wake up car" | Not yet tested on a car |
+| Recover an ECU that won't start (ME7) | Works in Antler's emulator with the real loaders of 17 ME7 softwares (2000-2007). Not yet tested on a car |
+| VW / Audi ME7 over the K-line: detect, log, read, fault codes | Checked against a simulated engine computer. Not yet confirmed on a car |
 
 ## Cables
 
@@ -439,6 +451,11 @@ versions.
   jazdw and maZer.GTi.
 - [rlinewiz](https://github.com/rlinewiz), developer of OpenMoose, and the wider
   Volvo tuning community, for logging definitions, testing and ECU reads.
+- The VW / Audi side follows free community work from the
+  nefariousmotorsports.com (NefMoto) world: **mki**'s ME7Logger and ME7Info
+  (file format and variable definitions), **Tony**'s NefMoto flashing and
+  seed/key methods, the **ME7Sum** checksum method, and the Flash Suite
+  project's me7suite, which Antler's K-line code is a port of.
 - [TysiacSzescset](https://github.com/TysiacSzescset) and
   [VolvoMagicTunerStudio](https://github.com/TysiacSzescset/VolvoMagicTunerStudio-releases),
   the inspiration that set Antler off down this path.
