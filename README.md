@@ -1,4 +1,4 @@
-**[Download Antler 1.5.1](https://github.com/sanders60r/Antler/releases/download/v1.5.1/Antler-1.5.1.exe)**
+**[Download Antler 1.5.2](https://github.com/sanders60r/Antler/releases/download/v1.5.2/Antler-1.5.2.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,24 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with everything filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.5.1
+## What's new in 1.5.2
+
+- **Reset**, over Detect car: ends the session with the car and forgets it,
+  a full disconnect before the next car.
+- Logging, **Full**: the live tiles now cover the whole screen and are sized
+  to fit, every one of them, with nothing to scroll. Esc ends it.
+- Logging, **Start monitor**: shows the channels ticked Live without saving a
+  log file.
+- Logging, **your own log profiles**: Save as keeps your ticks under a name,
+  also after a restart.
+- Logging: `<profile>` in the log file name, and a VolvoTools `.csv` channel
+  list can be loaded like an `.xml`.
+- Logging: Flex fuel tick box on the 50WRHJ H10 file, for a bin with the
+  sensorless Flex Fuel patch.
+- VW / Audi: the fast init wake-up is timed more exactly, and Log all keeps
+  to the 24 channels the K-line carries.
+
+## From 1.5.1
 
 - **2006 V50 / S40 2.5T, ME9 program 1X25T05 P010C900** (software 30684642):
   after a Read, Antler loads this program's own logging file, 58 channels.
