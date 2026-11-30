@@ -1,4 +1,4 @@
-**[Download Antler 1.5.0](https://github.com/sanders60r/Antler/releases/download/v1.5.0/Antler-1.5.0.exe)**
+**[Download Antler 1.5.1](https://github.com/sanders60r/Antler/releases/download/v1.5.1/Antler-1.5.1.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,26 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with everything filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.5
+## What's new in 1.5.1
+
+- **2006 V50 / S40 2.5T, ME9 program 1X25T05 P010C900** (software 30684642):
+  after a Read, Antler loads this program's own logging file, 58 channels.
+  After Detect car alone it is still logged by identifier.
+- VW / Audi: Detect car puts the KKL cable the car answered on in the Cable
+  box.
+- VW / Audi: after a flash read Antler restarts the engine computer, so
+  logging can start without ignition off and on.
+- VW / Audi: **Read RAM**, and a **Test** button that finds the fastest speed
+  your cable manages.
+- VW / Audi: a new install starts at 38400 with fast init. Slow init is tried
+  by itself when fast init gets no answer.
+- VW / Audi: Audi A4 1.8T 4B0906018CH (software 1037360101) is known to the
+  Ignition, Fueling and Boost control tabs: KFZW, FKKVS, TVUB, KFLDRL and
+  KFLDIMX. No KRKTE for it yet.
+- Send report: on a VW / Audi it now carries the flash read and the K-line
+  record of each job, and names the cable. EEPROM reads are not sent.
+
+## From 1.5
 
 - **Read and Flash no longer stop at "The engine is running"** when the engine
   computer gives an engine speed no engine has (16383 rpm, seen on a 2006 V50).
@@ -382,7 +401,8 @@ version fixes things and supports more cars.
 | Mongoose driver-fix pointer on Windows 11 (new in 1.1.0) | Not yet confirmed on a PC with the problem |
 | Recovery after an interrupted write, "Wake up car" | Not yet tested on a car |
 | Recover an ECU that won't start (ME7) | Works in Antler's emulator with the real loaders of 17 ME7 softwares (2000-2007). Not yet tested on a car |
-| VW / Audi ME7 over the K-line: detect, log, read, fault codes | Checked against a simulated engine computer. Not yet confirmed on a car |
+| VW / Audi ME7 over the K-line: detect, log, flash read, EEPROM read | Worked on one car (2001 Audi A4 1.8T, 4B0906018CH, KKL cable; 1 MB read in 6 minutes at 38400) |
+| VW / Audi: fault codes, Read RAM, speed Test, J2534 cables | Checked against a simulated engine computer. Not yet confirmed on a car |
 
 ## Cables
 
