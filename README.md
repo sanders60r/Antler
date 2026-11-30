@@ -1,4 +1,4 @@
-**[Download Antler 1.4.0](https://github.com/sanders60r/Antler/releases/download/v1.4.0/Antler-1.4.0.exe)**
+**[Download Antler 1.5.0](https://github.com/sanders60r/Antler/releases/download/v1.5.0/Antler-1.5.0.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,20 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with everything filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.4
+## What's new in 1.5
+
+- **Read and Flash no longer stop at "The engine is running"** when the engine
+  computer gives an engine speed no engine has (16383 rpm, seen on a 2006 V50).
+  Antler asks again another way, and if it still can't tell, it asks you
+  whether the engine is off.
+- Battery: the engine computer's reading is only used when it agrees with the
+  cable.
+- ME9 software 30684642 (the 2006 program) is logged by identifier until its
+  own logging file is checked on a car.
+- VW / Audi: a KKL cable (FTDI, CH340, Prolific, CP210x) is found on its COM
+  port and picked by itself.
+
+## From 1.4
 
 - **VW / Audi needs no Python any more.** Detect car, logging, fault codes,
   flash and EEPROM read and the checksum buttons all run inside Antler, with a
