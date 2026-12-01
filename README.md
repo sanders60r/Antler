@@ -1,4 +1,4 @@
-**[Download Antler 1.5.2](https://github.com/sanders60r/Antler/releases/download/v1.5.2/Antler-1.5.2.exe)**
+**[Download Antler 1.6.0](https://github.com/sanders60r/Antler/releases/download/v1.6.0/Antler-1.6.0.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,38 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with everything filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.5.2
+## What's new in 1.6.0
+
+- Fueling: the injector tab (KRKTE / TVUB) now knows 30 more ME7 softwares,
+  from the older 00 / 10 / 1X / 20 / 30 series to 40GMHJ and 50GNHJ.
+- Fueling: FKKVS is found at its own address on 19 more softwares, so its
+  injection-time axis is read right on the older ones.
+- 10MMHJ: the injector tab works on it.
+- VW / Audi: Check / Fix checksums refuses a Volvo file instead of reporting it
+  as uncorrectable.
+- VW / Audi: the speed Test no longer reports a good cable as stuck at 10400.
+- VW / Audi 1037360101: **Read flash** works in the normal session through a
+  small program Antler puts in the ECU's RAM (never flash or EEPROM) and takes
+  out again. No programming session, so no flash attempt is counted, no P0602
+  flag is set, and no ignition off is needed afterwards.
+- VW / Audi 1037360101: **Read CPU ROM** saves the processor's own 32 KB
+  start-up ROM, which on this ECU is what runs and differs from the flash's
+  boot sector.
+- VW / Audi 1037360101: the **Fast** logging method is in the public build.
+- VW / Audi: **187500** in the Speed box and the speed Test. A 1 MB read on
+  1037360101 takes about 1.5 minutes at 187500, 2.5 at 124800 and 6 at 38400.
+  With an FTDI cable, set its Latency Timer to 1 ms (Device Manager, the COM
+  port, Port Settings, Advanced).
+- VW / Audi: the speed Test no longer takes EEPROM pages the ECU holds back for
+  a cable fault.
+- VW / Audi: Check / Fix checksums on a 2.7T (8D0907551M) car read no longer
+  reports two false errors (the ECU's own flash counter is read as the factory
+  file has it).
+- **Reset** over Detect car is now called **Disconnect**.
+- ME9: programs are named by their version (P010E500, P010G210 ...), not by the
+  boot block's S-number, which several programs share.
+
+## From 1.5.2
 
 - **Reset**, over Detect car: ends the session with the car and forgets it,
   a full disconnect before the next car.
