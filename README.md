@@ -1,4 +1,4 @@
-**[Download Antler 1.6.0](https://github.com/sanders60r/Antler/releases/download/v1.6.0/Antler-1.6.0.exe)**
+**[Download Antler 1.6.1](https://github.com/sanders60r/Antler/releases/download/v1.6.1/Antler-1.6.1.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,32 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with everything filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.6.0
+## What's new in 1.6.1
+
+- **Read: EEPROM** (Volvo ME7), next to Full flash and RAM only. Saves the ECU's
+  512-byte EEPROM (fault memory, adaptations, configuration) in a few seconds,
+  from the copy the engine software keeps in RAM: no boot loader, nothing
+  written. Works on 2002 and newer ME7 ECUs; a RAM read saves it too. Each read
+  comes with a .txt that says what each page holds. The file includes the ECU's
+  security data, so keep it to yourself.
+
+For VW / Audi over the K-line, on a worn or cheap cable:
+
+- An answer garbled on the line is taken from the ECU's own resend (a 360101
+  sends an answer again when its echo check fails) instead of failing the job.
+- An ECU stuck repeating one answer, which a bad cable can cause at a high
+  speed, is recognised within seconds. Antler says so plainly: ignition off for
+  10 seconds, then on, and use a lower speed.
+- The speed **Test** reads full-length answers twice and fails a speed if any
+  answer came in garbled, so it no longer passes a speed the cable can't hold
+  through a long read.
+- **Read flash** on a noisy line drops to smaller blocks and reads on instead of
+  stopping.
+- **Send report** carries a CPU ROM read, names the car detected before a
+  Disconnect, and no longer tells a PC with only a KKL cable that it has no
+  cable driver.
+
+## From 1.6.0
 
 - Fueling: the injector tab (KRKTE / TVUB) now knows 30 more ME7 softwares,
   from the older 00 / 10 / 1X / 20 / 30 series to 40GMHJ and 50GNHJ.
