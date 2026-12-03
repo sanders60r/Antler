@@ -1,4 +1,4 @@
-**[Download Antler 1.6.1](https://github.com/sanders60r/Antler/releases/download/v1.6.1/Antler-1.6.1.exe)**
+**[Download Antler 1.6.2](https://github.com/sanders60r/Antler/releases/download/v1.6.2/Antler-1.6.2.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -23,8 +23,8 @@ platform you have, which file to load or which settings to pick.
 
 1. Plug in the cable and switch the ignition on.
 2. Press **Detect car**.
-3. **If the button turns green and says "Car Detected!", you are good to go.**
-   Read, flash or log.
+3. **If the dot on Detect car turns green and it says "Car detected", you are
+   good to go.** Read, flash or log.
 
 **If it does not turn green, press Send report and I will fix it.** That is the
 whole idea: you should never have to work out what went wrong yourself.
@@ -32,10 +32,55 @@ whole idea: you should never have to work out what went wrong yourself.
 **If your car answers but Antler does not know its software yet**, Antler asks
 whether you want to add it. Press **Read my car** and Antler reads the engine
 computer in one go (memory and flash on ME7, flash on ME9), then opens Send
-report with everything filled in. Press Send, and your car gets added in an
+report with your car's details filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.6.1
+## What's new in 1.6.2
+
+- **A new, cleaner look.** Calmer colours, a tidier sidebar, and screens that
+  keep their size instead of stretching to fill the window.
+- **Logging:** the live tiles always fit their panel, with nothing to scroll.
+  **Full window** and **Full screen** open the large view straight away.
+- **Logging, Flex fuel:** the flex blend is always logged and always shown as a
+  live tile. Flex fuel now means sensorless flex only; the option for the older
+  sensor patch is gone for now.
+- **Send report** and the other forms start empty. Only a detected car fills in
+  its model, year and engine.
+- **Get the update** opens this page, with the download and what's new.
+- **Tuning tabs:** Save bin writes straight into the bin you loaded, with no
+  copies or extra files. A bin changed by another program after you loaded it
+  is not saved over.
+- **Flash:** no copy is kept in a Flashed folder; corrected checksums are
+  written into the file you flashed. The file is checked again when you press
+  Write, so a change made after picking it is never lost.
+- **50GSHJ:** seven channels in the second logging file now read from the right
+  address.
+- **Fueling, KRKTE / TVUB:** on the 1999-2001 softwares the injector dead times
+  were read 20 % too high; they are now read and written at the right scale.
+- **Boost control:** a duty ceiling above 100 % (stock on 10MMHJ and 10MQHJ) is
+  shown as "no duty cap".
+- **ME9, 2006 V50 / S40 (P010D500):** the logging file was checked address by
+  address against the program and gains the fuel pressure sensor channel.
+- **Fueling:** the injector tab now knows 50QFHJ, 50GRHJ, 60GPHJ, 60GSHJ and
+  20N0MH, and tells the two 2XFEMH builds apart. FKKVS is found on all of them
+  except 20N0MH.
+- **Boost control:** 20KSHJ, 20NDMA, 20NGHJ, 50QFHJ, 50GRHJ, 40GMHJ, 60GPHJ and
+  60GSHJ are now supported. On the 2003 2XFEMH the duty ceiling was read from the
+  wrong place; it and the I-term, IAT and altitude maps now read right.
+- **Ignition:** the knock blender supports 20N0MH and 30NESC, and shows the rpm
+  and load axes on the 2003 2XFEMH.
+- **Calibration tools (the HTML pages):** a 50WRHJ dataset with no definition of
+  its own, such as 53WRA, uses the maps of the program it runs, as Antler does.
+- **ME9 write:** Antler first reads the one area of the ECU that a write leaves as
+  it is (about a minute), so the checksums match what is in the ECU. If the file
+  differs from the ECU there, it asks before writing. The last 64 KB, which the
+  write empties, now counts as empty in the checksums.
+- **Logging, Full screen:** the live values no longer freeze after the monitor
+  switches off and comes back.
+- **Send report:** with a car detected, the older read and RAM dump it adds are
+  only ones from that kind of car.
+
+## From 1.6.1
 
 - **Read: EEPROM** (Volvo ME7), next to Full flash and RAM only. Saves the ECU's
   512-byte EEPROM (fault memory, adaptations, configuration) in a few seconds,
@@ -201,12 +246,12 @@ Every time you open Antler it greets you with this screen, and after an update
 it tells you so. It covers what Antler does, the three steps above, what has
 been proven on real cars and what is coming next.
 
-The amber **What's New?** button takes you straight to the patch notes. Press
+The **What's new** button takes you straight to the patch notes. Press
 **Get started** when you are ready.
 
 ![Antler's welcome screen](screenshots/welcome.png)
 
-### What's New?
+### What's new
 
 The patch notes list what changed in each version, in plain words, newest first.
 You can open them any time from **Patch notes** in the bottom-left corner.
@@ -222,9 +267,9 @@ control**, **Fueling** and **Ignition** for the tuning tools.
 **Detect car is the only button you need to press first.** It finds your car,
 reads the VIN and the software in the engine computer, and fills in the top bar
 for you: software, flash size, logging file, car and VIN. The VIN stays hidden
-until you press **Show VIN**. When the button turns green, the car is recognised
-and everything else is set up. Until then it is red, and the buttons that need
-the car say **Detect car first**.
+until you press **Show VIN**. When the dot on the button turns green, the car is
+recognised and everything else is set up. Until then it is red, and the buttons
+that need the car say **Detect car first**.
 
 - **Read** saves a full copy of your engine computer to a `.bin` file. Do this
   first; it is your backup. Nothing is written to the car.
@@ -233,7 +278,7 @@ the car say **Detect car first**.
   look right. It also shows your battery voltage and warns you when it is low.
   Before a flash read or a write, Antler checks that the engine is not running
   and asks you to switch it off and turn the key back to position II.
-- **When a read finishes, an amber Send this read button appears.** One press
+- **When a read finishes, a Send this read button appears.** One press
   sends that `.bin` straight to me. No hunting for files, no attaching anything
   to an email.
 
@@ -273,7 +318,7 @@ with a logging file loaded and the **Boost control** log profile picked:
   PSI with the small slider on its tile.
 - The units button next to **5120** sets vehicle speed to MPH or km/h, in the
   log file and on the tiles. Antler remembers your choice.
-- **When you stop a log, an amber Send this log button appears.** One press
+- **When you stop a log, a Send this log button appears.** One press
   sends that log straight to me.
 - **5120**, **Speed density** and **Flex fuel** are for cars with those specific
   custom setups. **Leave them alone unless you know your car needs them.**
