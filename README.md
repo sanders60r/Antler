@@ -1,4 +1,4 @@
-**[Download Antler 1.6.2](https://github.com/sanders60r/Antler/releases/download/v1.6.2/Antler-1.6.2.exe)**
+**[Download Antler 1.6.3](https://github.com/sanders60r/Antler/releases/download/v1.6.3/Antler-1.6.3.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,22 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with your car's details filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.6.2
+## What's new in 1.6.3
+
+- **Logging:** the channel list columns can be dragged wider or narrower and keep
+  their widths after a restart. A cut-off description shows in full when you point at it.
+- **Fault codes:** the CEM, climate (CCM) and door (PDM) modules on P1 cars no
+  longer fail with "Wrong data length" when another module talks at the same moment.
+- **Logging and fault codes:** when the car does not answer at all (asleep, or the
+  ignition off), the message says so and what to do. A log that fails to start no
+  longer leaves an empty file behind.
+- **Fueling, FKKVS:** the corrections now start at 70 % smoothing, 3 passes, and
+  spread into empty neighbouring cells.
+- **Logging, XP:** a Pressure choice (Stock / XP) for a bin with the XP patch on
+  50GPHJ, 50GSHJ and the 50WRHJ H10, H9Z, Z8Z and Z6 builds. Boost and manifold
+  pressure then read past 2560 mBar.
+
+## From 1.6.2
 
 - **A new, cleaner look.** Calmer colours, a tidier sidebar, and screens that
   keep their size instead of stretching to fill the window.
