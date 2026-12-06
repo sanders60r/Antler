@@ -271,7 +271,7 @@ The **What's new** button takes you straight to the patch notes. Press
 The patch notes list what changed in each version, in plain words, newest first.
 You can open them any time from **Patch notes** in the bottom-left corner.
 
-![Antler's patch notes for 1.1.0](screenshots/patch-notes.png)
+![Antler's patch notes for 1.6.3](screenshots/patch-notes.png)
 
 ### The main screen
 
@@ -509,11 +509,11 @@ These are raw hex values. Always switch your editor to hex when you edit NOLRA.
 ### Updates
 
 Antler checks for a newer version each time it starts. When there is one, the
-bottom-left corner tells you, as in this copy of 0.9.31 announcing 1.1.0. Press
+bottom-left corner tells you, as in this copy of 1.6.2 announcing 1.6.3. Press
 **Get the update** to open the download page. Please stay up to date: each
 version fixes things and supports more cars.
 
-![Antler 0.9.31 showing that version 1.1.0 is out](screenshots/update.png)
+![Antler 1.6.2 showing that version 1.6.3 is out](screenshots/update.png)
 
 ## What has been tested
 
