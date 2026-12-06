@@ -37,219 +37,56 @@ upcoming update.
 
 ## What's new in 1.6.3
 
-- **Logging:** the channel list columns can be dragged wider or narrower and keep
-  their widths after a restart. A cut-off description shows in full when you point at it.
-- **Fault codes:** the CEM, climate (CCM) and door (PDM) modules on P1 cars no
-  longer fail with "Wrong data length" when another module talks at the same moment.
-- **Logging and fault codes:** when the car does not answer at all (asleep, or the
-  ignition off), the message says so and what to do. A log that fails to start no
-  longer leaves an empty file behind.
-- **Fueling, FKKVS:** the corrections now start at 70 % smoothing, 3 passes, and
-  spread into empty neighbouring cells.
-- **Logging, XP:** a Pressure choice (Stock / XP) for a bin with the XP patch on
-  50GPHJ, 50GSHJ and the 50WRHJ H10, H9Z, Z8Z and Z6 builds. Boost and manifold
-  pressure then read past 2560 mBar.
+- **Logging:** resizable channel list columns that remember their width, and a
+  Stock / XP pressure choice for bins with the XP patch (reads past 2560 mBar).
+- **Fault codes:** P1 CEM, climate and door modules read reliably.
+- **Clearer messages** when the car doesn't answer (asleep or ignition off), and
+  no empty log file left behind.
+- **FKKVS:** stronger default smoothing (70 %, 3 passes, spreads into empty cells).
 
 ## From 1.6.2
 
-- **A new, cleaner look.** Calmer colours, a tidier sidebar, and screens that
-  keep their size instead of stretching to fill the window.
-- **Logging:** the live tiles always fit their panel, with nothing to scroll.
-  **Full window** and **Full screen** open the large view straight away.
-- **Logging, Flex fuel:** the flex blend is always logged and always shown as a
-  live tile. Flex fuel now means sensorless flex only; the option for the older
-  sensor patch is gone for now.
-- **Send report** and the other forms start empty. Only a detected car fills in
-  its model, year and engine.
-- **Get the update** opens this page, with the download and what's new.
-- **Tuning tabs:** Save bin writes straight into the bin you loaded, with no
-  copies or extra files. A bin changed by another program after you loaded it
-  is not saved over.
-- **Flash:** no copy is kept in a Flashed folder; corrected checksums are
-  written into the file you flashed. The file is checked again when you press
-  Write, so a change made after picking it is never lost.
-- **50GSHJ:** seven channels in the second logging file now read from the right
-  address.
-- **Fueling, KRKTE / TVUB:** on the 1999-2001 softwares the injector dead times
-  were read 20 % too high; they are now read and written at the right scale.
-- **Boost control:** a duty ceiling above 100 % (stock on 10MMHJ and 10MQHJ) is
-  shown as "no duty cap".
-- **ME9, 2006 V50 / S40 (P010D500):** the logging file was checked address by
-  address against the program and gains the fuel pressure sensor channel.
-- **Fueling:** the injector tab now knows 50QFHJ, 50GRHJ, 60GPHJ, 60GSHJ and
-  20N0MH, and tells the two 2XFEMH builds apart. FKKVS is found on all of them
-  except 20N0MH.
-- **Boost control:** 20KSHJ, 20NDMA, 20NGHJ, 50QFHJ, 50GRHJ, 40GMHJ, 60GPHJ and
-  60GSHJ are now supported. On the 2003 2XFEMH the duty ceiling was read from the
-  wrong place; it and the I-term, IAT and altitude maps now read right.
-- **Ignition:** the knock blender supports 20N0MH and 30NESC, and shows the rpm
-  and load axes on the 2003 2XFEMH.
-- **Calibration tools (the HTML pages):** a 50WRHJ dataset with no definition of
-  its own, such as 53WRA, uses the maps of the program it runs, as Antler does.
-- **ME9 write:** Antler first reads the one area of the ECU that a write leaves as
-  it is (about a minute), so the checksums match what is in the ECU. If the file
-  differs from the ECU there, it asks before writing. The last 64 KB, which the
-  write empties, now counts as empty in the checksums.
-- **Logging, Full screen:** the live values no longer freeze after the monitor
-  switches off and comes back.
-- **Send report:** with a car detected, the older read and RAM dump it adds are
-  only ones from that kind of car.
+- **New look:** calmer colours, a tidier sidebar, screens that keep their size.
+- **Logging:** live tiles always fit; Full screen no longer freezes after the
+  monitor sleeps; flex blend always logged.
+- **Safer saving and flashing:** Save bin and Flash write into your own file,
+  with no copies, and won't overwrite a file changed elsewhere.
+- **More softwares in the tuning tabs:** injector, boost and knock tools cover
+  more ME7 programs, with several 1999-2003 map and scaling fixes.
+- **ME9:** checksums on write now match the ECU, and the 2006 V50 / S40
+  logging file gains fuel pressure.
+- **Forms** start empty; Send report only adds reads from your kind of car.
 
 ## From 1.6.1
 
-- **Read: EEPROM** (Volvo ME7), next to Full flash and RAM only. Saves the ECU's
-  512-byte EEPROM (fault memory, adaptations, configuration) in a few seconds,
-  from the copy the engine software keeps in RAM: no boot loader, nothing
-  written. Works on 2002 and newer ME7 ECUs; a RAM read saves it too. Each read
-  comes with a .txt that says what each page holds. The file includes the ECU's
-  security data, so keep it to yourself.
-
-For VW / Audi over the K-line, on a worn or cheap cable:
-
-- An answer garbled on the line is taken from the ECU's own resend (a 360101
-  sends an answer again when its echo check fails) instead of failing the job.
-- An ECU stuck repeating one answer, which a bad cable can cause at a high
-  speed, is recognised within seconds. Antler says so plainly: ignition off for
-  10 seconds, then on, and use a lower speed.
-- The speed **Test** reads full-length answers twice and fails a speed if any
-  answer came in garbled, so it no longer passes a speed the cable can't hold
-  through a long read.
-- **Read flash** on a noisy line drops to smaller blocks and reads on instead of
-  stopping.
-- **Send report** carries a CPU ROM read, names the car detected before a
-  Disconnect, and no longer tells a PC with only a KKL cable that it has no
-  cable driver.
+- **Read EEPROM** (ME7, 2002 on) in a few seconds, nothing written. It holds the
+  ECU's security data, so keep it to yourself.
+- **VW / Audi:** much more reliable on worn or cheap K-line cables.
 
 ## From 1.6.0
 
-- Fueling: the injector tab (KRKTE / TVUB) now knows 30 more ME7 softwares,
-  from the older 00 / 10 / 1X / 20 / 30 series to 40GMHJ and 50GNHJ.
-- Fueling: FKKVS is found at its own address on 19 more softwares, so its
-  injection-time axis is read right on the older ones.
-- 10MMHJ: the injector tab works on it.
-- VW / Audi: Check / Fix checksums refuses a Volvo file instead of reporting it
-  as uncorrectable.
-- VW / Audi: the speed Test no longer reports a good cable as stuck at 10400.
-- VW / Audi 1037360101: **Read flash** works in the normal session through a
-  small program Antler puts in the ECU's RAM (never flash or EEPROM) and takes
-  out again. No programming session, so no flash attempt is counted, no P0602
-  flag is set, and no ignition off is needed afterwards.
-- VW / Audi 1037360101: **Read CPU ROM** saves the processor's own 32 KB
-  start-up ROM, which on this ECU is what runs and differs from the flash's
-  boot sector.
-- VW / Audi 1037360101: the **Fast** logging method is in the public build.
-- VW / Audi: **187500** in the Speed box and the speed Test. A 1 MB read on
-  1037360101 takes about 1.5 minutes at 187500, 2.5 at 124800 and 6 at 38400.
-  With an FTDI cable, set its Latency Timer to 1 ms (Device Manager, the COM
-  port, Port Settings, Advanced).
-- VW / Audi: the speed Test no longer takes EEPROM pages the ECU holds back for
-  a cable fault.
-- VW / Audi: Check / Fix checksums on a 2.7T (8D0907551M) car read no longer
-  reports two false errors (the ECU's own flash counter is read as the factory
-  file has it).
-- **Reset** over Detect car is now called **Disconnect**.
-- ME9: programs are named by their version (P010E500, P010G210 ...), not by the
-  boot block's S-number, which several programs share.
+- **Fueling:** the injector and FKKVS tools know dozens more ME7 softwares.
+- **VW / Audi:** flash and CPU ROM reads without a programming session, Fast
+  logging, 187500 baud, and checksum fixes.
+- ME9 programs are named by version; Reset is now Disconnect.
 
-## From 1.5.2
+## From 1.5.x
 
-- **Reset**, over Detect car: ends the session with the car and forgets it,
-  a full disconnect before the next car.
-- Logging, **Full**: the live tiles now cover the whole screen and are sized
-  to fit, every one of them, with nothing to scroll. Esc ends it.
-- Logging, **Start monitor**: shows the channels ticked Live without saving a
-  log file.
-- Logging, **your own log profiles**: Save as keeps your ticks under a name,
-  also after a restart.
-- Logging: `<profile>` in the log file name, and a VolvoTools `.csv` channel
-  list can be loaded like an `.xml`.
-- Logging: Flex fuel tick box on the 50WRHJ H10 file, for a bin with the
-  sensorless Flex Fuel patch.
-- VW / Audi: the fast init wake-up is timed more exactly, and Log all keeps
-  to the 24 channels the K-line carries.
+- **Logging:** full-screen tiles, Start monitor (no file), your own log profiles,
+  and VolvoTools `.csv` channel lists.
+- **2006 V50 / S40 ME9:** its own logging file after a Read.
+- **Read and Flash** no longer stop on a false "engine is running".
+- **VW / Audi:** cable auto-detect, Read RAM, a speed Test, and A4 1.8T maps.
 
-## From 1.5.1
+## From 1.1 to 1.4
 
-- **2006 V50 / S40 2.5T, ME9 program 1X25T05 P010C900** (software 30684642):
-  after a Read, Antler loads this program's own logging file, 58 channels.
-  After Detect car alone it is still logged by identifier.
-- VW / Audi: Detect car puts the KKL cable the car answered on in the Cable
-  box.
-- VW / Audi: after a flash read Antler restarts the engine computer, so
-  logging can start without ignition off and on.
-- VW / Audi: **Read RAM**, and a **Test** button that finds the fastest speed
-  your cable manages.
-- VW / Audi: a new install starts at 38400 with fast init. Slow init is tried
-  by itself when fast init gets no answer.
-- VW / Audi: Audi A4 1.8T 4B0906018CH (software 1037360101) is known to the
-  Ignition, Fueling and Boost control tabs: KFZW, FKKVS, TVUB, KFLDRL and
-  KFLDIMX. No KRKTE for it yet.
-- Send report: on a VW / Audi it now carries the flash read and the K-line
-  record of each job, and names the cable. EEPROM reads are not sent.
-
-## From 1.5
-
-- **Read and Flash no longer stop at "The engine is running"** when the engine
-  computer gives an engine speed no engine has (16383 rpm, seen on a 2006 V50).
-  Antler asks again another way, and if it still can't tell, it asks you
-  whether the engine is off.
-- Battery: the engine computer's reading is only used when it agrees with the
-  cable.
-- ME9 software 30684642 (the 2006 program) is logged by identifier until its
-  own logging file is checked on a car.
-- VW / Audi: a KKL cable (FTDI, CH340, Prolific, CP210x) is found on its COM
-  port and picked by itself.
-
-## From 1.4
-
-- **VW / Audi needs no Python any more.** Detect car, logging, fault codes,
-  flash and EEPROM read and the checksum buttons all run inside Antler, with a
-  KKL cable or a J2534 cable. There is nothing to install. Antler no longer
-  puts Python files next to itself, and removes the ones 1.3 left there.
-- VW / Audi logging: when Antler made the logging list itself, a channel whose
-  address it could not confirm a second way is marked **unconfirmed** in the
-  channel list.
-- **Recover ECU** only takes the engine computer's own answer as caught.
-
-## From 1.3
-
-- **Recover an ECU that won't start** (ME7): on the Flash card, for a car left
-  unable to start by an interrupted write. No Detect car needed.
-- Tuning tabs: Save bin now saves into the bin you loaded and keeps one
-  untouched copy beside it. The tabs share the same bin and logs as you switch.
-- More cars: the 2007 ME9 program P010D600 in the tuning tabs, and Speed
-  density logging on every 50WRHJ file.
-- **VW / Audi ME7 (1.8T and 2.7T)** over the K-line, in the same screens: Detect
-  car, logging, flash read and fault codes. Flashing a VW / Audi is switched
-  off as a safeguard. (1.3 needed Python 3 installed for this; 1.4 does not.)
-
-1.3.1 changes the VW / Audi side only:
-
-- Antler carries no helper program any more. 1.3.0 unpacked one
-  (`ME7Info.exe`) into a `VAG` folder next to itself; if your antivirus
-  objected to 1.3.0, that is the likely reason. Run from the same folder,
-  1.3.1 deletes that copy.
-- For an ECU it does not know, Antler makes the logging list from your flash
-  read by itself.
-- Logging: a **5120 file** box, for cars running a 5120 file, so boost and the
-  other pressures read true instead of half.
-
-## From 1.2.0
-
-- The 1999 S80 2.0T automatic (20S1 software) is now recognised, with its own
-  logging file. The Ignition tab recognises it too.
-
-From 1.1.0, released the same day:
-
-- The 2007 V50 2.5T (ME9) has its own logging file, and the Fueling, Boost
-  control and Ignition tabs recognise it.
-- Log channel names are the same on every car.
-- **Windows 11 with a Mongoose cable that will not connect:** Antler now points
-  you to the driver fix (see [Cables](#cables)).
-- Diagnostics: ABS fault codes now have names, and the later C30, S40, V50 and
-  C70 ABS units can be read and cleared too.
-- 50WRHJ cars: logging files are now named by the car's program
-  (`50WRHJ-H9Z` and so on), so the name no longer shows another car's code.
+- **Recover an ECU that won't start** (ME7).
+- **VW / Audi ME7** (1.8T, 2.7T): detect, log, read and fault codes, with
+  nothing extra to install.
+- More cars: 1999 S80 2.0T, 2007 V50 2.5T, ME9 P010D600; 50WRHJ logging files
+  named by program.
+- ABS fault codes named, later P1 ABS units read and cleared; a Windows 11
+  Mongoose driver hint.
 
 The full list for every version is under **Patch notes** in Antler.
 
