@@ -1,4 +1,4 @@
-**[Download Antler 1.6.4](https://github.com/sanders60r/Antler/releases/download/v1.6.4/Antler-1.6.4.exe)**
+**[Download Antler 1.6.5](https://github.com/sanders60r/Antler/releases/download/v1.6.5/Antler-1.6.5.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,15 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with your car's details filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.6.4
+## What's new in 1.6.5
+
+- **Updates reset settings:** updating Antler puts the settings back to their defaults,
+  so nothing from an older version can clash with the new one. Saved log profiles and
+  the 5120 / XP / SD / Flex ticks are kept; set the extra folder and units again.
+- **Log profiles:** a saved profile now says which of its channels the loaded logging
+  file does not have.
+
+## From 1.6.4
 
 - **Logging:** 36 ME7 logging files have more channels, including knock retard per
   cylinder. Emulator-checked, not yet tried on a car.
