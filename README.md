@@ -1,4 +1,4 @@
-**[Download Antler 1.6.3](https://github.com/sanders60r/Antler/releases/download/v1.6.3/Antler-1.6.3.exe)**
+**[Download Antler 1.6.4](https://github.com/sanders60r/Antler/releases/download/v1.6.4/Antler-1.6.4.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,16 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with your car's details filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.6.3
+## What's new in 1.6.4
+
+- **Logging:** 36 ME7 logging files have more channels, including knock retard per
+  cylinder. Emulator-checked, not yet tried on a car.
+- **Screen:** stays on during a log, and the window refreshes when the screen comes
+  back on.
+- **Window:** opens centred instead of maximized.
+- **Fixed:** pedal position on the 50WRHJ Z6 build.
+
+## From 1.6.3
 
 - **Logging:** resizable channel list columns that remember their width, and a
   Stock / XP pressure choice for bins with the XP patch (reads past 2560 mBar).
