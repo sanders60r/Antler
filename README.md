@@ -1,4 +1,4 @@
-**[Download Antler 1.6.5](https://github.com/sanders60r/Antler/releases/download/v1.6.5/Antler-1.6.5.exe)**
+**[Download Antler 1.6.6](https://github.com/sanders60r/Antler/releases/download/v1.6.6/Antler-1.6.6.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,17 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with your car's details filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.6.5
+## What's new in 1.6.6
+
+- **Updates keep your settings:** the extra folder, cars, cable and units stay. A
+  setting only goes back to its default when a new version stores it differently.
+- **Logging:** after a drive, Antler says when a channel that should move (load, air
+  mass, injection time, manifold pressure, throttle, ignition) never changed. The
+  Boost control profile ticks all its channels again.
+- **Read and Flash:** when one fails, Send report now carries what was on the bus.
+- **Fueling:** a Flatten FKKVS button on the KRKTE / TVUB tab.
+
+## From 1.6.5
 
 - **Updates reset settings:** updating Antler puts the settings back to their defaults,
   so nothing from an older version can clash with the new one. Saved log profiles and
@@ -125,7 +135,7 @@ The **What's new** button takes you straight to the patch notes. Press
 The patch notes list what changed in each version, in plain words, newest first.
 You can open them any time from **Patch notes** in the bottom-left corner.
 
-![Antler's patch notes for 1.6.3](screenshots/patch-notes.png)
+![Antler's patch notes for 1.6.6](screenshots/patch-notes.png)
 
 ### The main screen
 
@@ -363,11 +373,11 @@ These are raw hex values. Always switch your editor to hex when you edit NOLRA.
 ### Updates
 
 Antler checks for a newer version each time it starts. When there is one, the
-bottom-left corner tells you, as in this copy of 1.6.2 announcing 1.6.3. Press
+bottom-left corner tells you, as in this copy of 1.6.5 announcing 1.6.6. Press
 **Get the update** to open the download page. Please stay up to date: each
 version fixes things and supports more cars.
 
-![Antler 1.6.2 showing that version 1.6.3 is out](screenshots/update.png)
+![Antler 1.6.5 showing that version 1.6.6 is out](screenshots/update.png)
 
 ## What has been tested
 
