@@ -1,4 +1,4 @@
-**[Download Antler 1.6.6](https://github.com/sanders60r/Antler/releases/download/v1.6.6/Antler-1.6.6.exe)**
+**[Download Antler 1.6.7](https://github.com/sanders60r/Antler/releases/download/v1.6.7/Antler-1.6.7.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -34,6 +34,12 @@ whether you want to add it. Press **Read my car** and Antler reads the engine
 computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with your car's details filled in. Press Send, and your car gets added in an
 upcoming update.
+
+## What's new in 1.6.7
+
+- **Logging:** the Speed density and Flex fuel tick boxes and the XP pressure
+  choice are now on every 50-series logging file. The new ones are checked on the
+  emulator, not yet on a car.
 
 ## What's new in 1.6.6
 
