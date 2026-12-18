@@ -1,4 +1,4 @@
-**[Download Antler 1.6.8](https://github.com/sanders60r/Antler/releases/download/v1.6.8/Antler-1.6.8.exe)**
+**[Download Antler 1.7.0](https://github.com/sanders60r/Antler/releases/download/v1.7.0/Antler-1.7.0.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,22 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with your car's details filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.6.8
+## What's new in 1.7.0
+
+- **Logging:** an **All channels** box over the channel list shows every channel
+  known for your software (400-1,700 on the 40- and 50-series builds), not just the
+  usual list. Tick only what you need: each channel slows the log. It is off again
+  at the next start.
+- **2001-2002 2.0 T / 2.3 T / 2.4 T:** the logging file is now picked by the code
+  inside the bin, so 20KPSC and 20FMFP reads that run 20FEMH code, and 2XFEMH rev2
+  (B5244T7), get the right channels. New file: 00NHHJ.
+- **Detect:** a 2007-2009 V70 2.5 T (ME9 3X25T00, P020G200), which only answers
+  over UDS, is now found and set to P2_UDS. A Denso V8 (XC90 / S80 V8) is
+  recognised too and its software shown. Not yet tried on a car.
+- **ME9 RAM dump:** a range the engine computer refuses is saved as 00 and the
+  dump goes on. A channel it refuses is left empty in the log.
+
+## From 1.6.8
 
 - **Flex fuel:** the log and the live tile now show the ethanol content (E%), worked
   out from the fuel factor the sensorless flex patch learns. It is the flex tile; the
