@@ -1,4 +1,4 @@
-**[Download Antler 1.8.0](https://github.com/sanders60r/Antler/releases/download/v1.8.0/Antler-1.8.0.exe)**
+**[Download Antler 1.8.1](https://github.com/sanders60r/Antler/releases/download/v1.8.1/Antler-1.8.1.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,13 +35,18 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with your car's details filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.8.0
+## What's new in 1.8.1
+
+- CEM: the PIN can now be entered as a decimal number, as ModUnlock shows it.
+
+## From 1.8.0
 
 - P3 (Denso) engine computer: read support.
 - Logging: fuel pressure on every profile.
 - Fast logging improvements.
 - Calibration tools: fixes and improvements.
 - Better cable support.
+- CEM: view and edit the P2 car config.
 - General fixes and polish.
 
 ## From 1.7.0
