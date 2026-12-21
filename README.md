@@ -35,112 +35,45 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with your car's details filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.7.0
+## What's new in 1.8.0
 
-- **Logging:** an **All channels** box over the channel list shows every channel
-  known for your software (400-1,700 on the 40- and 50-series builds), not just the
-  usual list. Tick only what you need: each channel slows the log. It is off again
-  at the next start.
-- **2001-2002 2.0 T / 2.3 T / 2.4 T:** the logging file is now picked by the code
-  inside the bin, so 20KPSC and 20FMFP reads that run 20FEMH code, and 2XFEMH rev2
-  (B5244T7), get the right channels. New file: 00NHHJ.
-- **Detect:** a 2007-2009 V70 2.5 T (ME9 3X25T00, P020G200), which only answers
-  over UDS, is now found and set to P2_UDS. A Denso V8 (XC90 / S80 V8) is
-  recognised too and its software shown. Not yet tried on a car.
-- **ME9 RAM dump:** a range the engine computer refuses is saved as 00 and the
-  dump goes on. A channel it refuses is left empty in the log.
+- P3 (Denso) engine computer: read support.
+- Logging: fuel pressure on every profile.
+- Fast logging improvements.
+- Calibration tools: fixes and improvements.
+- Better cable support.
+- General fixes and polish.
 
-## From 1.6.8
+## From 1.7.0
 
-- **Flex fuel:** the log and the live tile now show the ethanol content (E%), worked
-  out from the fuel factor the sensorless flex patch learns. It is the flex tile; the
-  blend is still logged.
+- Fast logging for 50-series software.
+- Logging: a new default profile and more channels to choose from.
+- Detect recognises more cars and software.
+- Calibration tools: fixes and improvements.
+- Reads and RAM dumps are more robust.
 
-## From 1.6.7
+## From 1.6.x
 
-- **Logging:** the Speed density and Flex fuel tick boxes and the XP pressure
-  choice are now on every 50-series logging file. The new ones are checked on the
-  emulator, not yet on a car.
-
-## From 1.6.6
-
-- **Updates keep your settings:** the extra folder, cars, cable and units stay. A
-  setting only goes back to its default when a new version stores it differently.
-- **Logging:** after a drive, Antler says when a channel that should move (load, air
-  mass, injection time, manifold pressure, throttle, ignition) never changed. The
-  Boost control profile ticks all its channels again.
-- **Read and Flash:** when one fails, Send report now carries what was on the bus.
-- **Fueling:** a Flatten FKKVS button on the KRKTE / TVUB tab.
-
-## From 1.6.5
-
-- **Updates reset settings:** updating Antler puts the settings back to their defaults,
-  so nothing from an older version can clash with the new one. Saved log profiles and
-  the 5120 / XP / SD / Flex ticks are kept; set the extra folder and units again.
-- **Log profiles:** a saved profile now says which of its channels the loaded logging
-  file does not have.
-
-## From 1.6.4
-
-- **Logging:** 36 ME7 logging files have more channels, including knock retard per
-  cylinder. Emulator-checked, not yet tried on a car.
-- **Screen:** stays on during a log, and the window refreshes when the screen comes
-  back on.
-- **Window:** opens centred instead of maximized.
-- **Fixed:** pedal position on the 50WRHJ Z6 build.
-
-## From 1.6.3
-
-- **Logging:** resizable channel list columns that remember their width, and a
-  Stock / XP pressure choice for bins with the XP patch (reads past 2560 mBar).
-- **Fault codes:** P1 CEM, climate and door modules read reliably.
-- **Clearer messages** when the car doesn't answer (asleep or ignition off), and
-  no empty log file left behind.
-- **FKKVS:** stronger default smoothing (70 %, 3 passes, spreads into empty cells).
-
-## From 1.6.2
-
-- **New look:** calmer colours, a tidier sidebar, screens that keep their size.
-- **Logging:** live tiles always fit; Full screen no longer freezes after the
-  monitor sleeps; flex blend always logged.
-- **Safer saving and flashing:** Save bin and Flash write into your own file,
-  with no copies, and won't overwrite a file changed elsewhere.
-- **More softwares in the tuning tabs:** injector, boost and knock tools cover
-  more ME7 programs, with several 1999-2003 map and scaling fixes.
-- **ME9:** checksums on write now match the ECU, and the 2006 V50 / S40
-  logging file gains fuel pressure.
-- **Forms** start empty; Send report only adds reads from your kind of car.
-
-## From 1.6.1
-
-- **Read EEPROM** (ME7, 2002 on) in a few seconds, nothing written. It holds the
-  ECU's security data, so keep it to yourself.
-- **VW / Audi:** much more reliable on worn or cheap K-line cables.
-
-## From 1.6.0
-
-- **Fueling:** the injector and FKKVS tools know dozens more ME7 softwares.
-- **VW / Audi:** flash and CPU ROM reads without a programming session, Fast
-  logging, 187500 baud, and checksum fixes.
-- ME9 programs are named by version; Reset is now Disconnect.
+- Logging: more channels, more logging files, and Speed density, Flex fuel and XP on every 50-series file.
+- Flex fuel: the ethanol content is shown and logged.
+- Read EEPROM (ME7).
+- Calibration tools cover more software.
+- Updates keep your settings.
+- New look, and safer saving and flashing.
+- ME9 and VW / Audi fixes.
 
 ## From 1.5.x
 
-- **Logging:** full-screen tiles, Start monitor (no file), your own log profiles,
-  and VolvoTools `.csv` channel lists.
-- **2006 V50 / S40 ME9:** its own logging file after a Read.
-- **Read and Flash** no longer stop on a false "engine is running".
-- **VW / Audi:** cable auto-detect, Read RAM, a speed Test, and A4 1.8T maps.
+- Logging: full-screen tiles, monitor mode and your own log profiles.
+- More reliable reads and flashes.
+- VW / Audi improvements.
 
 ## From 1.1 to 1.4
 
-- **Recover an ECU that won't start** (ME7).
-- **VW / Audi ME7** (1.8T, 2.7T): detect, log, read and fault codes, with
-  nothing extra to install.
-- More cars: 1999 S80 2.0T, 2007 V50 2.5T, ME9 P010D600; 50WRHJ logging files
-  named by program.
-- ABS fault codes named, later P1 ABS units read and cleared; a Windows 11
-  Mongoose driver hint.
+- Recover an ECU that won't start (ME7).
+- VW / Audi ME7 support.
+- More cars and software.
+- Fault code improvements.
 
 The full list for every version is under **Patch notes** in Antler.
 
