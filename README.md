@@ -1,4 +1,4 @@
-**[Download Antler 1.8.1](https://github.com/sanders60r/Antler/releases/download/v1.8.1/Antler-1.8.1.exe)**
+**[Download Antler 1.8.2](https://github.com/sanders60r/Antler/releases/download/v1.8.2/Antler-1.8.2.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,14 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with your car's details filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.8.1
+## What's new in 1.8.2
+
+- S80 / V70 2.5T (P3, ME9): now shown as P3 (ME9).
+- Read: says clearly when an engine computer isn't supported yet.
+- Fault codes: clearing is checked by reading again, and works on the airbag module. Codes that weren't really there no longer show up.
+- CEM: Verify PIN works on 2005+ cars. Writing the config to the car is off for now.
+
+## From 1.8.1
 
 - CEM: the PIN can now be entered as a decimal number, as ModUnlock shows it.
 
