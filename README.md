@@ -1,4 +1,4 @@
-**[Download Antler 1.9.0](https://github.com/sanders60r/Antler/releases/download/v1.9.0/Antler-1.9.0.exe)**
+**[Download Antler Beta 2.0](https://github.com/sanders60r/Antler/releases/download/v2.0/Antler-Beta-2.0.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,17 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with your car's details filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in 1.8.2
+## What's new in Beta 2.0
+
+- CEM: read and write the Car Config straight over the cable, with no extra tools.
+- Flashing: reads more genuine Volvo `.vbf` files, and says clearly when one is compressed.
+- P3 (Denso) engine: more reliable reading, and safer flashing. It backs up before writing and can resume a write that was cut short.
+- P3 (Denso) flash: an optional Verify after write reads the ECU back and reports every mismatch, not just the first. Off by default.
+- Logging: written to disk as it records, so a crash or lost power keeps everything up to the last moment.
+- Read and Flash warn if another tool (VIDA / DiCE) is already on the cable, or if the bus speed does not match the car. These are warnings only; the job still runs.
+- More experimental, bench-only flashing: P3 2 MB restyling, Recover for a UDS ECU that will not answer, and the TF-80 gearbox.
+
+## From 1.8.2
 
 - S80 / V70 2.5T (P3, ME9): now shown as P3 (ME9).
 - Read: says clearly when an engine computer isn't supported yet.
