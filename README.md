@@ -1,4 +1,4 @@
-**[Download Antler Beta 2.0](https://github.com/sanders60r/Antler/releases/download/v2.0/Antler-Beta-2.0.exe)**
+**[Download Antler Beta 2.1](https://github.com/sanders60r/Antler/releases/download/v2.1/Antler-Beta-2.1.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
@@ -35,7 +35,14 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with your car's details filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in Beta 2.0
+## What's new in Beta 2.1
+
+- S80 / V70 2.5T (ME9) engine: Antler can now find the engine computer's security PIN over the cable, so you can unlock it for tuning without VIDA. Experimental - try it on the bench first.
+- Logging: a new Injector duty % channel for ME7 and ME9, on the Tuning and Fueling profiles.
+- Logging: Denso knock retard, per cylinder and all cylinders, on the Denso log.
+- A refreshed look, plus general fixes and polish.
+
+## From 2.0
 
 - CEM: read and write the Car Config straight over the cable, with no extra tools.
 - Flashing: reads more genuine Volvo `.vbf` files, and says clearly when one is compressed.
