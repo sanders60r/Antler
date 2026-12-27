@@ -1,4 +1,4 @@
-**[Download Antler Beta 2.2.2](https://github.com/sanders60r/Antler/releases/download/v2.2.2/Antler-Beta-2.2.2.exe)**
+**[Download Antler Beta 2.2.3](https://github.com/sanders60r/Antler/releases/download/v2.2.3/Antler-Beta-2.2.3.exe)**
 is the direct link, but please take the time to read this whole page first.
 
 [Help support the development of the Antler project by contributing to ensure its continuous improvement.](https://www.paypal.com/donate/?business=HPAFAKEF7BT34&no_recurring=0&item_name=Help+support+the+development+of+the+Antler+project+by+contributing+to+ensure+its+continuous+improvement.&currency_code=USD)
