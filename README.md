@@ -35,7 +35,14 @@ computer in one go (memory and flash on ME7, flash on ME9), then opens Send
 report with your car's details filled in. Press Send, and your car gets added in an
 upcoming update.
 
-## What's new in Beta 2.1
+## What's new in Beta 2.3.0
+
+- 3.0 T6 (P3 Denso) 2 MB restyling: writing (flashing) the engine computer is now possible. It stays locked until you've saved a full backup read, or confirm you already have one.
+- A new Stage-1 check runs the flash loader without writing anything, so you can confirm the engine computer accepts it before you flash.
+- Experimental and new - not yet proven on a car; keep a known-good backup.
+- General fixes and polish.
+
+## From 2.1
 
 - S80 / V70 2.5T (ME9) engine: Antler can now find the engine computer's security PIN over the cable, so you can unlock it for tuning without VIDA. Experimental - try it on the bench first.
 - Logging: a new Injector duty % channel for ME7 and ME9, on the Tuning and Fueling profiles.
